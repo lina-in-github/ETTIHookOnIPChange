@@ -1,2 +1,2 @@
-240e:3bc:af:dca0:15af:ea43:c3bc:1b7c
+240e:3bc:af:dca0::1002
 bore.pub:33792
